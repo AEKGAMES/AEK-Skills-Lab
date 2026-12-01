@@ -2,15 +2,42 @@
 
 # 🧰 AEK-Skills-Lab
 
-**La boîte à outils Claude d'AEK GAMES — 26 skills gratuits, ouverts et prêts à l'emploi.**
-*26 free, open, ready-to-use skills for Claude: SEO, AdSense, AI, code, learning.*
+**La boîte à outils Claude, gratuite et ouverte, pour créer, lancer et faire grandir un projet web ou IA.**
+*A free, open toolbox of 26 Claude skills to research, build, launch and grow a web or AI project.*
+
+`26 skills` · `SEO` · `AdSense` · `IA locale` · `étude de marché` · `faisabilité` · `apprentissage gratuit` · `MIT`
 
 </div>
 
 ---
 
-## ✨ Pourquoi ce dépôt ?
-Un *skill* est un petit dossier d'instructions que Claude lit pour faire mieux une tâche précise. Ici : des méthodes claires, des checklists et des scripts pour **gagner du temps, apprendre gratuitement et lancer des projets web rentables** — sans rien payer.
+## 🎯 En une phrase
+Ce dépôt donne à Claude des **méthodes de travail professionnelles** (checklists, modèles, scripts) pour t'aider à passer d'une idée à un projet en ligne rentable : *est-ce faisable ? qui sont mes concurrents ? quels outils choisir ? comment être trouvé sur Google ? comment le monétiser ? comment apprendre ce qui me manque, gratuitement ?*
+
+## 🧩 C'est quoi un « skill » ?
+Un skill est un dossier avec un fichier `SKILL.md` : des instructions précises que Claude charge **seulement quand la tâche le demande**. Résultat : des réponses plus structurées, plus complètes et plus régulières qu'avec une simple question, sans avoir à réécrire un long prompt à chaque fois.
+
+## 💡 À quoi ça sert, concrètement ?
+| Tu veux… | Tu demandes à Claude | Skills utilisés |
+|---|---|---|
+| Savoir si une idée vaut le coup | « Fais l'étude de faisabilité de mon idée de site de… » | `feasibility-study`, `market-analysis`, `competitor-analysis` |
+| Choisir langages et outils | « Quelle stack pour un SaaS IA avec paiements ? » | `tech-stack-selector`, `ai-tool-site-launch` |
+| Être visible sur Google | « Audite cette page et propose 20 mots-clés en clusters » | `seo-page-audit`, `seo-keyword-research`, `seo-content-brief` |
+| Écrire du contenu utile | « Rédige un article à partir de ce brief » | `blog-article-writer`, `schema-markup-generator` |
+| Gagner de l'argent avec un site | « Mon site est-il prêt pour AdSense ? Plan à 90 jours » | `adsense-readiness`, `site-monetization-audit`, `business-model-canvas` |
+| Accélérer un site lent | « Pourquoi mon LCP est mauvais ? » | `core-web-vitals-fix`, `accessibility-review` |
+| Faire tourner une IA chez soi | « Quel modèle pour 24 Go de VRAM ? » | `local-llm-setup`, `prompt-engineering-toolkit` |
+| Apprendre sans payer | « Plan d'étude Python → IA sur 6 mois » | `free-programming-books` (5 049 ressources), `study-plan-builder` |
+| Publier sans fuite de données | « Vérifie mon dépôt avant de le rendre public » | `secrets-leak-check`, `github-publish-from-phone` |
+
+## 👥 Pour qui ?
+- **Créateurs de sites et blogueurs** : audit SEO, mots-clés, articles, AdSense, vitesse.
+- **Entrepreneurs et porteurs d'idées** : faisabilité, marché, concurrents, modèle économique, choix techniques *avant* de dépenser du temps ou de l'argent.
+- **Développeurs débutants à confirmés** : revue de code, automatisation Python, analyse de données, lancement d'un outil IA, accessibilité.
+- **Étudiants et autodidactes** : accès rapide à des milliers de livres et cours gratuits, plans d'étude personnalisés.
+- **Passionnés d'IA locale** : dimensionner un GPU, choisir Ollama / llama.cpp / vLLM et un modèle ouvert.
+- **Freelances et petites agences** : briefs de contenu, audits, rapports clients reproductibles.
+- **Personnes avec peu de moyens** : tout est gratuit, utilisable depuis un simple navigateur ou un téléphone (voir `github-publish-from-phone`).
 
 ## 📦 Les skills
 
@@ -66,15 +93,32 @@ Un *skill* est un petit dossier d'instructions que Claude lit pour faire mieux u
 git clone https://github.com/AEKGAMES/AEK-Skills-Lab.git
 cp -r AEK-Skills-Lab/seo-page-audit ~/.claude/skills/
 ```
-**Claude.ai** : zippe le dossier du skill puis *Settings → Capabilities → Skills → Upload*.
-Ensuite demande simplement, par exemple : *« Audite le SEO de cette page »* ou *« Fais-moi un plan d'étude Python »*.
+**Claude.ai** : zippe le dossier du skill, puis *Settings → Capabilities → Skills → Upload*.
+Ensuite parle normalement : Claude choisit le bon skill d'après sa description.
 
-## 🔒 Confiance & vie privée
+## 🔧 Comment c'est construit
+- Chaque skill : un `SKILL.md` (champs `name` + `description`, puis la méthode, les modèles et les règles de qualité).
+- Quelques skills embarquent un petit **script Python testé** (`search.py`, `gsc_quickwins.py`, `scan.py`) qui tourne en local, sans clé API ni compte.
+- Les skills se complètent : l'étude de faisabilité appelle l'analyse de marché, le plan d'étude interroge l'index de livres gratuits, etc.
+
+## ⚖️ Limites et honnêteté
+- Les skills sont des **méthodes**, pas des garanties : aucun skill ne promet un revenu, une approbation AdSense ou un classement Google.
+- Les chiffres de marché, prix et volumes doivent venir de **sources que tu peux vérifier** ; les skills demandent de distinguer *sourcé / estimé / supposé*.
+- Règles et outils changent vite (Google, AdSense, modèles d'IA) : vérifie toujours la documentation officielle actuelle.
+- Rien ici ne remplace un avis juridique, financier ou médical.
+
+## 🔒 Vie privée
 Aucun mot de passe, clé API ni donnée personnelle dans ce dépôt. Utilise `secrets-leak-check` avant de publier tes propres projets.
 
 ## 🤝 Contribuer
-*Issues* et *pull requests* bienvenues : nouveaux skills, corrections, traductions. Un skill = un dossier avec un `SKILL.md` (champs `name` et `description`).
+Les *issues* et *pull requests* sont les bienvenues : nouveaux skills, corrections, traductions. Un bon skill = une description qui dit **quand** l'utiliser, une méthode en étapes, un format de sortie clair, et des règles anti-invention.
 
-## 📄 Licence & crédits
+## 📄 Licence et crédits
 Code et documentation : [MIT](LICENSE). Index de `free-programming-books` : CC BY 4.0, source [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) — voir [NOTICE.md](NOTICE.md).
-Les recommandations (SEO, AdSense, IA locale…) évoluent vite : vérifie toujours les règles et versions officielles actuelles.
+
+---
+<div align="center">
+
+**English summary** — *AEK-Skills-Lab* is a set of 26 free Claude skills covering feasibility & market research, competitor analysis, tech-stack choice, SEO, AdSense readiness, performance, local LLMs, prompt engineering, automation, data analysis, code review, accessibility and free learning resources. For site owners, founders, developers, students and freelancers. MIT licensed.
+
+</div>
